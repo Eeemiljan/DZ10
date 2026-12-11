@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EX11/EX11.csproj" />
+  <Project Path="EX12/EX12.csproj" />
+  <Project Path="PRJ/PRJ.csproj" />
+</Solution>
